@@ -27,7 +27,7 @@
 * description (text)
  
 ### images
-i* d (Primary Key, Auto Increment)
+* id (Primary Key, Auto Increment)
 * truck_id (Foreign Key to Truck id)
 * image_url (varchar)
  
